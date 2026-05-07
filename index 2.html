@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rinrada Taeinchay | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:#f8fcff;
+      color:#1e293b;
+      line-height:1.7;
+    }
+
+    :root{
+      --primary:#4da8ff;
+      --secondary:#eaf6ff;
+      --dark:#1e293b;
+      --gray:#64748b;
+      --white:#ffffff;
+    }
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    section{
+      padding:90px 0;
+    }
+
+    h1,h2,h3{
+      color:var(--dark);
+    }
+
+    h2{
+      text-align:center;
+      font-size:2rem;
+      margin-bottom:20px;
+    }
+
+    p{
+      color:var(--gray);
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      background:linear-gradient(to right,#eef7ff,#ffffff);
+    }
+
+    .hero-content{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:60px;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      flex:1;
+    }
+
+    .hero-text h1{
+      font-size:3.5rem;
+      line-height:1.2;
+      margin-bottom:20px;
+    }
+
+    .hero-text span{
+      color:var(--primary);
+    }
+
+    .hero-text h3{
+      font-weight:500;
+      margin-bottom:25px;
+      color:var(--gray);
+    }
+
+    .hero-text p{
+      max-width:550px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 30px;
+      border-radius:50px;
+      background:var(--primary);
+      color:white;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .hero-image img{
+      width:360px;
+      height:360px;
+      object-fit:cover;
+      border-radius:50%;
+      border:8px solid white;
+      box-shadow:0 15px 40px rgba(0,0,0,0.1);
+    }
+
+    .about{
+      background:white;
+    }
+
+    .about-content{
+      max-width:850px;
+      margin:auto;
+      text-align:center;
+    }
+
+    .about-content p{
+      margin-bottom:20px;
+    }
+
+    .projects-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+      margin-top:50px;
+    }
+
+    .project-card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(0,0,0,0.06);
+    }
+
+    .project-card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .project-content{
+      padding:25px;
+    }
+
+    .skills{
+      background:white;
+    }
+
+    .skills-wrapper{
+      max-width:700px;
+      margin:auto;
+      margin-top:40px;
+    }
+
+    .skill{
+      margin-bottom:25px;
+    }
+
+    .skill-header{
+      display:flex;
+      justify-content:space-between;
+      margin-bottom:8px;
+      font-weight:600;
+    }
+
+    .skill-bar{
+      width:100%;
+      height:12px;
+      background:#dbeafe;
+      border-radius:30px;
+      overflow:hidden;
+    }
+
+    .skill-fill{
+      height:100%;
+      border-radius:30px;
+      background:linear-gradient(to right,#4da8ff,#8fd0ff);
+    }
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      margin-bottom:12px;
+      font-size:1.05rem;
+    }
+
+    .contact a{
+      color:var(--primary);
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:var(--gray);
+      font-size:0.9rem;
+    }
+
+    @media(max-width:768px){
+      .hero-content{
+        flex-direction:column-reverse;
+        text-align:center;
+      }
+
+      .hero-text h1{
+        font-size:2.5rem;
+      }
+
+      .hero-image img{
+        width:270px;
+        height:270px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+    <div class="container hero-content">
+
+      <div class="hero-text">
+        <h1>Hello, I'm <span>Rinrada Taeinchay</span></h1>
+
+        <h3>Marketing student passionate about brand storytelling</h3>
+
+        <p>
+          Third-year Logistics and Transportation Management student
+          passionate about branding, creative communication, and
+          strategic storytelling.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+
+      <div class="hero-image">
+        <img src="B9530D22-6E30-444A-9DEC-3A8BD323E8F1.png" alt="Rinrada Taeinchay">
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container">
+      <h2>About Me</h2>
+
+      <div class="about-content">
+        <p>
+          I am currently a third-year student in Logistics and
+          Transportation Management with strong interests in
+          marketing, branding, and digital communication.
+        </p>
+
+        <p>
+          I enjoy creating content, learning consumer behavior,
+          and exploring how storytelling can help brands connect
+          emotionally with audiences.
+        </p>
+
+        <p>
+          My goal is to grow professionally in marketing and creative
+          strategy roles where I can contribute innovative ideas and
+          strong communication skills.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects">
+    <div class="container">
+
+      <h2>Projects</h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <img src="https://via.placeholder.com/500x300.png?text=Project+1">
+          <div class="project-content">
+            <h3>Brand Campaign Concept</h3>
+            <p>Created a social media campaign concept focused on storytelling and audience engagement.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="https://via.placeholder.com/500x300.png?text=Project+2">
+          <div class="project-content">
+            <h3>Logistics Case Study</h3>
+            <p>Analyzed transportation and supply chain systems to improve operational efficiency.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="https://via.placeholder.com/500x300.png?text=Project+3">
+          <div class="project-content">
+            <h3>Creative Content Design</h3>
+            <p>Designed visual content and branding materials for promotional communication.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="skills">
+    <div class="container">
+
+      <h2>Skills</h2>
+
+      <div class="skills-wrapper">
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Brand Storytelling</span>
+            <span>90%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width:90%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Marketing Strategy</span>
+            <span>85%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width:85%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Content Creation</span>
+            <span>88%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width:88%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Communication</span>
+            <span>92%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width:92%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Teamwork</span>
+            <span>95%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width:95%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Creative Design</span>
+            <span>80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width:80%"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <h2>Contact</h2>
+
+      <p>Email: <a href="mailto:rinrada@example.com">rinrada@example.com</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/rinrada</a></p>
+      <p>Instagram: <a href="#">@rinrada</a></p>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Rinrada Taeinchay. All rights reserved.
+  </footer>
+
+</body>
+</html>
